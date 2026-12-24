@@ -1,4 +1,6 @@
 /*
+  Content-Security-Policy: frame-ancestors 'self'
+  X-Frame-Options: SAMEORIGIN
   X-Robots-Tag: noindex
   X-Content-Type-Options: nosniff
 /assets/*
