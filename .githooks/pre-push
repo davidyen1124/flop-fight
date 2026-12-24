@@ -1,0 +1,27 @@
+#!/bin/sh
+# Pushing main ships it: the exact commit being pushed is checked, built and uploaded to the Cloudflare Pages
+# project flop-fight (https://flop-fight.pages.dev) before the push goes out. If any step fails, the push stops,
+# so GitHub and the live site never disagree. No API token: it uses this machine's `npx wrangler login`.
+# Set up once per clone: git config core.hooksPath .githooks
+# Push without deploying (docs only, say): FLOP_SKIP_DEPLOY=1 git push
+set -e
+[ -n "$FLOP_SKIP_DEPLOY" ] && exit 0
+root=$(git rev-parse --show-toplevel)
+zero=0000000000000000000000000000000000000000
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$remote_ref" = refs/heads/main ] || continue
+  [ "$local_sha" = "$zero" ] && continue
+  subject=$(git -C "$root" log -1 --format=%s "$local_sha")
+  echo "🚇 Deploying $(git -C "$root" rev-parse --short "$local_sha") \"$subject\" to flop-fight.pages.dev"
+  tmp=$(mktemp -d "${TMPDIR:-/tmp}/flop-fight-deploy.XXXXXX")
+  trap 'rm -rf "$tmp"' EXIT
+  git -C "$root" archive "$local_sha" | tar -x -C "$tmp"
+  ln -s "$root/node_modules" "$tmp/node_modules"
+  (
+    cd "$tmp"
+    npm run check > check.log 2>&1 || { tail -40 check.log; echo "✋ npm run check failed: not deployed, not pushed"; exit 1; }
+    npm run build > build.log 2>&1 || { tail -40 build.log; echo "✋ npm run build failed: not deployed, not pushed"; exit 1; }
+    WRANGLER_HIDE_BANNER=true npx wrangler pages deploy dist --project-name=flop-fight --branch=main \
+      --commit-hash="$local_sha" --commit-message="$subject" --commit-dirty=true
+  ) < /dev/null
+done

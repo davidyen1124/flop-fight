@@ -1,0 +1,31 @@
+博愛座大亂鬥
+
+製作名單與完整素材來源
+https://flop-fight.pages.dev/credits.html
+
+博愛座阿姨的長褲、裁判的皮鞋與長褲經重新配色與調整尺寸，採用創用授權姓名標示 4.0 國際版。
+https://creativecommons.org/licenses/by/4.0/
+
+阿姨的長褲　Mindfront　https://www.makehumancommunity.org/node/790
+裁判的皮鞋　Mindfront　https://www.makehumancommunity.org/node/620
+裁判的長褲　Elvaerwyn　https://www.makehumancommunity.org/node/1796
+
+人體模型與造型　MakeHuman Community、MPFB2
+內彎短髮與毛衣　MargaretToigo
+短袖上衣　namuhekam
+座位乘客的服裝與髮型　MakeHuman Community（suits01、hair01）
+Margaret Toigo、Elvaerwyn、culturalibre、RehmanPolanski、aethelraed、mindfront、wdg
+https://static.makehumancommunity.org/assets/assetpacks.html
+以上造型採用公眾領域貢獻宣告。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+原創配樂　《下一站，換你坐》
+臺灣華語與英語配音　ElevenLabs（Matilda、Will、George）
+https://elevenlabs.io/
+
+立體繪圖　three.js（2010–2026 three.js 作者群）
+https://github.com/mrdoob/three.js/blob/dev/LICENSE
+模型解碼　meshoptimizer（Arseny Kapoulkine）
+https://github.com/zeux/meshoptimizer/blob/master/LICENSE.md
+物理引擎　Rapier（Dimforge EURL）
+https://www.apache.org/licenses/LICENSE-2.0

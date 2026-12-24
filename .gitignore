@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vercel/
+.wrangler/
+.env*
+.qa/
+.local/
+art/rejects/
+art/pitch/
+research/
+References/frames/
+blender/cache/
+*.blend1
+.DS_Store
+blender/build/
+__pycache__/
+*.log

@@ -1,0 +1,751 @@
+{
+  "clips": [
+    {
+      "id": "mrt-tank-taunt-0",
+      "who": "tank",
+      "kind": "taunt",
+      "file": "mrt-tank-taunt-0-addb16f9.mp3",
+      "text": "少年仔，博愛座借坐一下啦！",
+      "len": 2.616,
+      "take": "addb16f90c962878"
+    },
+    {
+      "id": "mrt-tank-taunt-1",
+      "who": "tank",
+      "kind": "taunt",
+      "file": "mrt-tank-taunt-1-ef2ef9dd.mp3",
+      "text": "阿姨有在練的啦！",
+      "len": 3.146,
+      "take": "ef2ef9dd8fc0c65c"
+    },
+    {
+      "id": "mrt-tank-punch-0",
+      "who": "tank",
+      "kind": "punch",
+      "file": "mrt-tank-punch-0-3eabcdf8.mp3",
+      "text": "讓座！",
+      "len": 0.812,
+      "take": "3eabcdf8068f0e89"
+    },
+    {
+      "id": "mrt-tank-punch-1",
+      "who": "tank",
+      "kind": "punch",
+      "file": "mrt-tank-punch-1-662bb2c5.mp3",
+      "text": "嘿！",
+      "len": 0.45,
+      "take": "5ce1acf1297a4fab"
+    },
+    {
+      "id": "mrt-tank-punch-2",
+      "who": "tank",
+      "kind": "punch",
+      "file": "mrt-tank-punch-2-91000270.mp3",
+      "text": "借過啦！",
+      "len": 1.06,
+      "take": "49d2e322bd250a25"
+    },
+    {
+      "id": "mrt-tank-kick-0",
+      "who": "tank",
+      "kind": "kick",
+      "file": "mrt-tank-kick-0-750a6e51.mp3",
+      "text": "腳抬起來！",
+      "len": 1.055,
+      "take": "750a6e51d9e6b736"
+    },
+    {
+      "id": "mrt-tank-kick-1",
+      "who": "tank",
+      "kind": "kick",
+      "file": "mrt-tank-kick-1-64081a6e.mp3",
+      "text": "阿姨跳土風舞的啦！",
+      "len": 2.758,
+      "take": "64081a6e7290c83f"
+    },
+    {
+      "id": "mrt-tank-bag-0",
+      "who": "tank",
+      "kind": "bag",
+      "file": "mrt-tank-bag-0-86de16d2.mp3",
+      "text": "我要掛東西啦！",
+      "len": 1.5,
+      "take": "86de16d2d5768347"
+    },
+    {
+      "id": "mrt-tank-bag-1",
+      "who": "tank",
+      "kind": "bag",
+      "file": "mrt-tank-bag-1-2e4943fe.mp3",
+      "text": "這袋有蘿蔔喔！",
+      "len": 1.207,
+      "take": "2e4943feedb6ddde"
+    },
+    {
+      "id": "mrt-tank-pass-0",
+      "who": "tank",
+      "kind": "pass",
+      "file": "mrt-tank-pass-0-d4343d67.mp3",
+      "text": "幫我提一下，蛋不要破喔！",
+      "len": 1.896,
+      "take": "d4343d67d7425889"
+    },
+    {
+      "id": "mrt-tank-boot-0",
+      "who": "tank",
+      "kind": "boot",
+      "file": "mrt-tank-boot-0-59602e20.mp3",
+      "text": "送你去對面坐！",
+      "len": 1.282,
+      "take": "59602e20d87d1271"
+    },
+    {
+      "id": "mrt-tank-hay-0",
+      "who": "tank",
+      "kind": "hay",
+      "file": "mrt-tank-hay-0-a8f0d534.mp3",
+      "text": "博愛座是我的啦！",
+      "len": 1.473,
+      "take": "a8f0d5347d185997"
+    },
+    {
+      "id": "mrt-tank-hay-1",
+      "who": "tank",
+      "kind": "hay",
+      "file": "mrt-tank-hay-1-ed0c38a3.mp3",
+      "text": "這拳有敬老卡啦！",
+      "len": 1.663,
+      "take": "ed0c38a3c4d4ff7a"
+    },
+    {
+      "id": "mrt-tank-hurt-0",
+      "who": "tank",
+      "kind": "hurt",
+      "file": "mrt-tank-hurt-0-932922e9.mp3",
+      "text": "唉唷！",
+      "len": 0.829,
+      "take": "932922e99b43a385"
+    },
+    {
+      "id": "mrt-tank-hurt-1",
+      "who": "tank",
+      "kind": "hurt",
+      "file": "mrt-tank-hurt-1-598dde1d.mp3",
+      "text": "夭壽喔！",
+      "len": 1.249,
+      "take": "598dde1ddaa52855"
+    },
+    {
+      "id": "mrt-tank-hurt-2",
+      "who": "tank",
+      "kind": "hurt",
+      "file": "mrt-tank-hurt-2-1c64a6f9.mp3",
+      "text": "我的腰啦！",
+      "len": 1.327,
+      "take": "1c64a6f9a35ac877"
+    },
+    {
+      "id": "mrt-tank-down-0",
+      "who": "tank",
+      "kind": "down",
+      "file": "mrt-tank-down-0-6cc81909.mp3",
+      "text": "地板也可以坐啦。",
+      "len": 1.799,
+      "take": "6cc81909ec92f730"
+    },
+    {
+      "id": "mrt-tank-down-1",
+      "who": "tank",
+      "kind": "down",
+      "file": "mrt-tank-down-1-0cf90520.mp3",
+      "text": "唉唷，我的尾椎喔⋯⋯",
+      "len": 2.902,
+      "take": "0cf90520e099d037"
+    },
+    {
+      "id": "mrt-tank-getup-0",
+      "who": "tank",
+      "kind": "getup",
+      "file": "mrt-tank-getup-0-31b6d5f8.mp3",
+      "text": "我還沒到站啦！",
+      "len": 1.559,
+      "take": "31b6d5f800ba65da"
+    },
+    {
+      "id": "mrt-tank-getup-1",
+      "who": "tank",
+      "kind": "getup",
+      "file": "mrt-tank-getup-1-614b3a80.mp3",
+      "text": "阿姨筋骨很好啦！",
+      "len": 2.85,
+      "take": "614b3a80fafbcf60"
+    },
+    {
+      "id": "mrt-tank-win-0",
+      "who": "tank",
+      "kind": "win",
+      "file": "mrt-tank-win-0-c03411aa.mp3",
+      "text": "早點讓座就好啦！",
+      "len": 2.586,
+      "take": "c03411aa8d2129fc"
+    },
+    {
+      "id": "mrt-tank-win-1",
+      "who": "tank",
+      "kind": "win",
+      "file": "mrt-tank-win-1-f915503a.mp3",
+      "text": "一整排我都坐啦！",
+      "len": 1.642,
+      "take": "f915503af3f42469"
+    },
+    {
+      "id": "mrt-tank-grab-0",
+      "who": "tank",
+      "kind": "grab",
+      "file": "mrt-tank-grab-0-5a69e0c2.mp3",
+      "text": "放我下來！我會自己走！",
+      "len": 2.004,
+      "take": "5a69e0c233dfff10"
+    },
+    {
+      "id": "mrt-tank-grab-1",
+      "who": "tank",
+      "kind": "grab",
+      "file": "mrt-tank-grab-1-88559d73.mp3",
+      "text": "我又不是吊環！",
+      "len": 1.476,
+      "take": "88559d73fbf44ff4"
+    },
+    {
+      "id": "mrt-tank-whoa-0",
+      "who": "tank",
+      "kind": "whoa",
+      "file": "mrt-tank-whoa-0-9055ea26.mp3",
+      "text": "怎麼飛過站了！",
+      "len": 1.467,
+      "take": "9055ea26201aa1a6"
+    },
+    {
+      "id": "mrt-tank-whiff-0",
+      "who": "tank",
+      "kind": "whiff",
+      "file": "mrt-tank-whiff-0-876d7810.mp3",
+      "text": "欸，人咧？",
+      "len": 1.162,
+      "take": "876d78108604ee60"
+    },
+    {
+      "id": "mrt-tank-poke-0",
+      "who": "tank",
+      "kind": "poke",
+      "file": "mrt-tank-poke-0-d6dca003.mp3",
+      "text": "戳什麼戳！",
+      "len": 1.15,
+      "take": "ba813e6341177ff7"
+    },
+    {
+      "id": "mrt-noodle-taunt-0",
+      "who": "noodle",
+      "kind": "taunt",
+      "file": "mrt-noodle-taunt-0-fd05e746.mp3",
+      "text": "阿姨，我也站一整天了欸！",
+      "len": 2.547,
+      "take": "fd05e74611559cdf"
+    },
+    {
+      "id": "mrt-noodle-taunt-1",
+      "who": "noodle",
+      "kind": "taunt",
+      "file": "mrt-noodle-taunt-1-d79edcb5.mp3",
+      "text": "我才剛坐下欸！",
+      "len": 1.467,
+      "take": "d79edcb588077687"
+    },
+    {
+      "id": "mrt-noodle-punch-0",
+      "who": "noodle",
+      "kind": "punch",
+      "file": "mrt-noodle-punch-0-c9cbbfad.mp3",
+      "text": "嘿！",
+      "len": 0.535,
+      "take": "c9cbbfad25894c39"
+    },
+    {
+      "id": "mrt-noodle-punch-1",
+      "who": "noodle",
+      "kind": "punch",
+      "file": "mrt-noodle-punch-1-a3a67fa2.mp3",
+      "text": "換我！",
+      "len": 0.8,
+      "take": "ea968d23068f6332"
+    },
+    {
+      "id": "mrt-noodle-punch-2",
+      "who": "noodle",
+      "kind": "punch",
+      "file": "mrt-noodle-punch-2-1cc1f8c9.mp3",
+      "text": "看拳！",
+      "len": 0.736,
+      "take": "1cc1f8c9417aa63a"
+    },
+    {
+      "id": "mrt-noodle-kick-0",
+      "who": "noodle",
+      "kind": "kick",
+      "file": "mrt-noodle-kick-0-95a79521.mp3",
+      "text": "飛踢啦！",
+      "len": 0.916,
+      "take": "95a79521f5d7ff36"
+    },
+    {
+      "id": "mrt-noodle-kick-1",
+      "who": "noodle",
+      "kind": "kick",
+      "file": "mrt-noodle-kick-1-9d08a120.mp3",
+      "text": "腳滑啦！",
+      "len": 1.06,
+      "take": "a7d3213fddde0d70"
+    },
+    {
+      "id": "mrt-noodle-bag-0",
+      "who": "noodle",
+      "kind": "bag",
+      "file": "mrt-noodle-bag-0-a7758179.mp3",
+      "text": "袋子要兩塊喔！",
+      "len": 1.159,
+      "take": "a7758179386f9989"
+    },
+    {
+      "id": "mrt-noodle-bag-1",
+      "who": "noodle",
+      "kind": "bag",
+      "file": "mrt-noodle-bag-1-7c1cad50.mp3",
+      "text": "裡面有便當欸！",
+      "len": 1.199,
+      "take": "7c1cad50f8e91d60"
+    },
+    {
+      "id": "mrt-noodle-pass-0",
+      "who": "noodle",
+      "kind": "pass",
+      "file": "mrt-noodle-pass-0-ba36fa49.mp3",
+      "text": "不好意思，幫我拿一下。",
+      "len": 1.754,
+      "take": "ba36fa49cd536bf9"
+    },
+    {
+      "id": "mrt-noodle-boot-0",
+      "who": "noodle",
+      "kind": "boot",
+      "file": "mrt-noodle-boot-0-686fa711.mp3",
+      "text": "對面有位子啦！",
+      "len": 1.115,
+      "take": "686fa711f2947afa"
+    },
+    {
+      "id": "mrt-noodle-rematch-0",
+      "who": "noodle",
+      "kind": "rematch",
+      "file": "mrt-noodle-rematch-0-8787fbc0.mp3",
+      "text": "你可以再試一次！",
+      "len": 2.623,
+      "take": "8787fbc0587785b2"
+    },
+    {
+      "id": "mrt-noodle-hay-0",
+      "who": "noodle",
+      "kind": "hay",
+      "file": "mrt-noodle-hay-0-335147a7.mp3",
+      "text": "末班車來啦！",
+      "len": 1.276,
+      "take": "335147a7cfddf3a5"
+    },
+    {
+      "id": "mrt-noodle-hay-1",
+      "who": "noodle",
+      "kind": "hay",
+      "file": "mrt-noodle-hay-1-0915e470.mp3",
+      "text": "大冰奶之拳！",
+      "len": 1.226,
+      "take": "0915e470b04a8cf4"
+    },
+    {
+      "id": "mrt-noodle-hurt-0",
+      "who": "noodle",
+      "kind": "hurt",
+      "file": "mrt-noodle-hurt-0-d18da4c2.mp3",
+      "text": "啊！",
+      "len": 0.513,
+      "take": "d18da4c2c0269f7c"
+    },
+    {
+      "id": "mrt-noodle-hurt-1",
+      "who": "noodle",
+      "kind": "hurt",
+      "file": "mrt-noodle-hurt-1-2834d38c.mp3",
+      "text": "太扯了吧！",
+      "len": 1.306,
+      "take": "2834d38c6b75bf2a"
+    },
+    {
+      "id": "mrt-noodle-hurt-2",
+      "who": "noodle",
+      "kind": "hurt",
+      "file": "mrt-noodle-hurt-2-43fac296.mp3",
+      "text": "我的臉啦！",
+      "len": 2.169,
+      "take": "43fac296bbafbae9"
+    },
+    {
+      "id": "mrt-noodle-down-0",
+      "who": "noodle",
+      "kind": "down",
+      "file": "mrt-noodle-down-0-8b5c4952.mp3",
+      "text": "阿姨，給妳坐啦⋯⋯",
+      "len": 2.062,
+      "take": "8b5c4952d9cdc58c"
+    },
+    {
+      "id": "mrt-noodle-down-1",
+      "who": "noodle",
+      "kind": "down",
+      "file": "mrt-noodle-down-1-3b039442.mp3",
+      "text": "到北車再叫我。",
+      "len": 2.47,
+      "take": "3b039442517989e2"
+    },
+    {
+      "id": "mrt-noodle-getup-0",
+      "who": "noodle",
+      "kind": "getup",
+      "file": "mrt-noodle-getup-0-7d8129b9.mp3",
+      "text": "欸，我還要轉車！",
+      "len": 1.583,
+      "take": "7d8129b9ba7ab69f"
+    },
+    {
+      "id": "mrt-noodle-getup-1",
+      "who": "noodle",
+      "kind": "getup",
+      "file": "mrt-noodle-getup-1-901b828c.mp3",
+      "text": "我的悠遊卡咧？",
+      "len": 1.058,
+      "take": "901b828cbc7cffbc"
+    },
+    {
+      "id": "mrt-noodle-win-0",
+      "who": "noodle",
+      "kind": "win",
+      "file": "mrt-noodle-win-0-13ece7b9.mp3",
+      "text": "終於有位子啦！",
+      "len": 1.376,
+      "take": "13ece7b9389f9509"
+    },
+    {
+      "id": "mrt-noodle-win-1",
+      "who": "noodle",
+      "kind": "win",
+      "file": "mrt-noodle-win-1-12dd1d18.mp3",
+      "text": "阿姨，旁邊還有空位啦！",
+      "len": 2.934,
+      "take": "12dd1d18acac7a86"
+    },
+    {
+      "id": "mrt-noodle-grab-0",
+      "who": "noodle",
+      "kind": "grab",
+      "file": "mrt-noodle-grab-0-dfeaa3dc.mp3",
+      "text": "我不是行李啦！",
+      "len": 1.298,
+      "take": "dfeaa3dc2d86624f"
+    },
+    {
+      "id": "mrt-noodle-grab-1",
+      "who": "noodle",
+      "kind": "grab",
+      "file": "mrt-noodle-grab-1-22b5e910.mp3",
+      "text": "放手啦，我要下車！",
+      "len": 1.89,
+      "take": "22b5e910e3e1c36a"
+    },
+    {
+      "id": "mrt-noodle-whoa-0",
+      "who": "noodle",
+      "kind": "whoa",
+      "file": "mrt-noodle-whoa-0-ef2c63c6.mp3",
+      "text": "我飛到淡水了啦！",
+      "len": 1.513,
+      "take": "ef2c63c6dc11c5c9"
+    },
+    {
+      "id": "mrt-noodle-whiff-0",
+      "who": "noodle",
+      "kind": "whiff",
+      "file": "mrt-noodle-whiff-0-35331438.mp3",
+      "text": "蛤？沒打到？",
+      "len": 1.825,
+      "take": "35331438e3208dd0"
+    },
+    {
+      "id": "mrt-noodle-poke-0",
+      "who": "noodle",
+      "kind": "poke",
+      "file": "mrt-noodle-poke-0-387c26f2.mp3",
+      "text": "不要一直戳啦！",
+      "len": 1.462,
+      "take": "387c26f27f884106"
+    },
+    {
+      "id": "mrt-ref-fight-0",
+      "who": "ref",
+      "kind": "fight",
+      "file": "mrt-ref-fight-0-6359e661.mp3",
+      "text": "車門關閉，開打！",
+      "len": 1.554,
+      "take": "6359e661484115b0"
+    },
+    {
+      "id": "mrt-ref-fight-1",
+      "who": "ref",
+      "kind": "fight",
+      "file": "mrt-ref-fight-1-5ec0b2c4.mp3",
+      "text": "預備，開始！",
+      "len": 1.331,
+      "take": "5ec0b2c4dfec6059"
+    },
+    {
+      "id": "mrt-ref-box-0",
+      "who": "ref",
+      "kind": "box",
+      "file": "mrt-ref-box-0-c6128025.mp3",
+      "text": "繼續！",
+      "len": 0.553,
+      "take": "c6128025defad636"
+    },
+    {
+      "id": "mrt-ref-1-0",
+      "who": "ref",
+      "kind": "1",
+      "file": "mrt-ref-1-0-e1306944.mp3",
+      "text": "一！",
+      "len": 0.404,
+      "take": "e1306944ffe05787"
+    },
+    {
+      "id": "mrt-ref-2-0",
+      "who": "ref",
+      "kind": "2",
+      "file": "mrt-ref-2-0-7877eb7a.mp3",
+      "text": "二！",
+      "len": 0.477,
+      "take": "7877eb7aefb2be43"
+    },
+    {
+      "id": "mrt-ref-3-0",
+      "who": "ref",
+      "kind": "3",
+      "file": "mrt-ref-3-0-33434bf4.mp3",
+      "text": "三！",
+      "len": 0.579,
+      "take": "33434bf429887c12"
+    },
+    {
+      "id": "mrt-ref-4-0",
+      "who": "ref",
+      "kind": "4",
+      "file": "mrt-ref-4-0-a2e8e264.mp3",
+      "text": "四！",
+      "len": 0.54,
+      "take": "0fe0116bd5eb8b7f"
+    },
+    {
+      "id": "mrt-ref-5-0",
+      "who": "ref",
+      "kind": "5",
+      "file": "mrt-ref-5-0-0e2a9b9a.mp3",
+      "text": "五！",
+      "len": 0.46,
+      "take": "194bbb487752bbab"
+    },
+    {
+      "id": "mrt-ref-6-0",
+      "who": "ref",
+      "kind": "6",
+      "file": "mrt-ref-6-0-c6c34347.mp3",
+      "text": "六！",
+      "len": 0.48,
+      "take": "4ebe8e5a9e40bbc4"
+    },
+    {
+      "id": "mrt-ref-7-0",
+      "who": "ref",
+      "kind": "7",
+      "file": "mrt-ref-7-0-19617b41.mp3",
+      "text": "七！",
+      "len": 0.56,
+      "take": "a8eb3bfd6c63875b"
+    },
+    {
+      "id": "mrt-ref-8-0",
+      "who": "ref",
+      "kind": "8",
+      "file": "mrt-ref-8-0-ecbd7a25.mp3",
+      "text": "八！",
+      "len": 0.5,
+      "take": "4b3eda20856d7f97"
+    },
+    {
+      "id": "mrt-ref-9-0",
+      "who": "ref",
+      "kind": "9",
+      "file": "mrt-ref-9-0-719fb1c8.mp3",
+      "text": "九！",
+      "len": 0.631,
+      "take": "719fb1c8809a5266"
+    },
+    {
+      "id": "mrt-ref-10-0",
+      "who": "ref",
+      "kind": "10",
+      "file": "mrt-ref-10-0-2151d4a8.mp3",
+      "text": "十！",
+      "len": 0.638,
+      "take": "2151d4a86a0758f3"
+    },
+    {
+      "id": "mrt-ref-out-0",
+      "who": "ref",
+      "kind": "out",
+      "file": "mrt-ref-out-0-e41cbe21.mp3",
+      "text": "比賽結束！",
+      "len": 0.947,
+      "take": "e41cbe219ddf66ff"
+    },
+    {
+      "id": "mrt-ref-nag-0",
+      "who": "ref",
+      "kind": "nag",
+      "file": "mrt-ref-nag-0-a6702fac.mp3",
+      "text": "請緊握扶手！",
+      "len": 1.35,
+      "take": "7ee360f516c5ce41"
+    },
+    {
+      "id": "mrt-ref-nag-1",
+      "who": "ref",
+      "kind": "nag",
+      "file": "mrt-ref-nag-1-125fa3d5.mp3",
+      "text": "這班車沒有座位。",
+      "len": 1.776,
+      "take": "125fa3d5a2d2d0f8"
+    },
+    {
+      "id": "mrt-ref-nag-2",
+      "who": "ref",
+      "kind": "nag",
+      "file": "mrt-ref-nag-2-4a42da94.mp3",
+      "text": "請先下後上！",
+      "len": 1.36,
+      "take": "8178f155d2dc36d2"
+    },
+    {
+      "id": "mrt-ref-kick-0",
+      "who": "ref",
+      "kind": "kick",
+      "file": "mrt-ref-kick-0-d3b24cf2.mp3",
+      "text": "不准踢人啦！",
+      "len": 1.195,
+      "take": "d3b24cf283322473"
+    },
+    {
+      "id": "mrt-ref-kick-1",
+      "who": "ref",
+      "kind": "kick",
+      "file": "mrt-ref-kick-1-8bce3395.mp3",
+      "text": "兩腳請站穩！",
+      "len": 1.33,
+      "take": "8bce33959ccb21a9"
+    },
+    {
+      "id": "mrt-ref-ow-0",
+      "who": "ref",
+      "kind": "ow",
+      "file": "mrt-ref-ow-0-6f4cfa3e.mp3",
+      "text": "唉唷！",
+      "len": 0.725,
+      "take": "6f4cfa3e46575aa6"
+    },
+    {
+      "id": "mrt-ref-what-0",
+      "who": "ref",
+      "kind": "what",
+      "file": "mrt-ref-what-0-f10b3941.mp3",
+      "text": "我是裁判欸！",
+      "len": 1.322,
+      "take": "f10b39413341340c"
+    },
+    {
+      "id": "mrt-ref-whiff-0",
+      "who": "ref",
+      "kind": "whiff",
+      "file": "mrt-ref-whiff-0-032dc3ac.mp3",
+      "text": "下一站，地板。",
+      "len": 1.479,
+      "take": "032dc3ac4f5e7035"
+    },
+    {
+      "id": "mrt-ref-corner-0",
+      "who": "ref",
+      "kind": "corner",
+      "file": "mrt-ref-corner-0-63ce941c.mp3",
+      "text": "退到黃線後面！",
+      "len": 1.165,
+      "take": "63ce941c8e6ad967"
+    },
+    {
+      "id": "mrt-ref-dazed-0",
+      "who": "ref",
+      "kind": "dazed",
+      "file": "mrt-ref-dazed-0-9cd24b33.mp3",
+      "text": "這是第幾站？",
+      "len": 2.221,
+      "take": "9cd24b33bf2524de"
+    },
+    {
+      "id": "mrt-ref-bell-0",
+      "who": "ref",
+      "kind": "bell",
+      "file": "mrt-ref-bell-0-0b8abd91.mp3",
+      "text": "誰按的下車鈴？",
+      "len": 1.339,
+      "take": "0b8abd91a49a1bfa"
+    },
+    {
+      "id": "mrt-ref-grab-0",
+      "who": "ref",
+      "kind": "grab",
+      "file": "mrt-ref-grab-0-6bbcd560.mp3",
+      "text": "裁判不能帶走啦！",
+      "len": 1.556,
+      "take": "6bbcd560d5050f23"
+    },
+    {
+      "id": "mrt-ref-whoa-0",
+      "who": "ref",
+      "kind": "whoa",
+      "file": "mrt-ref-whoa-0-4093071c.mp3",
+      "text": "站穩喔！",
+      "len": 1.184,
+      "take": "4093071c8d8527fd"
+    },
+    {
+      "id": "mrt-ref-poke-0",
+      "who": "ref",
+      "kind": "poke",
+      "file": "mrt-ref-poke-0-26b303fb.mp3",
+      "text": "不要碰裁判！",
+      "len": 0.987,
+      "take": "26b303fb037816fa"
+    }
+  ]
+}

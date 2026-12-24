@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#120f0c" />
+    <title>博愛座大亂鬥｜博愛座阿姨對決捷運乘客</title>
+    <meta name="description" content="「不好意思，幫我拿一下。」扮演博愛座阿姨或捷運乘客，甩袋出招，或把袋子交給旁邊的乘客，再來一記神踹！" />
+    <link rel="canonical" href="https://flop-fight.pages.dev/" />
+    <meta property="og:site_name" content="博愛座大亂鬥" />
+    <meta property="og:title" content="博愛座大亂鬥｜博愛座阿姨對決捷運乘客" />
+    <meta property="og:description" content="「不好意思，幫我拿一下。」扮演博愛座阿姨或捷運乘客，甩袋出招，或把袋子交給旁邊的乘客，再來一記神踹！" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:url" content="https://flop-fight.pages.dev/" />
+    <meta property="og:image" content="https://flop-fight.pages.dev/og.jpg?v=kick-1" />
+    <meta property="og:image:secure_url" content="https://flop-fight.pages.dev/og.jpg?v=kick-1" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="《博愛座大亂鬥》遊戲畫面。捷運乘客飛踢，博愛座阿姨一手提著茄芷袋、一手出拳，兩人同時往後仰。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="博愛座大亂鬥｜博愛座阿姨對決捷運乘客" />
+    <meta name="twitter:description" content="「不好意思，幫我拿一下。」扮演博愛座阿姨或捷運乘客，甩袋出招，或把袋子交給旁邊的乘客，再來一記神踹！" />
+    <meta name="twitter:image" content="https://flop-fight.pages.dev/og.jpg?v=kick-1" />
+    <meta name="twitter:image:alt" content="《博愛座大亂鬥》遊戲畫面。捷運乘客飛踢，博愛座阿姨一手提著茄芷袋、一手出拳，兩人同時往後仰。" />
+    <link rel="icon" href="/favicon.ico?v=car-1" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" href="/favicon.png?v=car-1" sizes="64x64" />
+    <link rel="icon" type="image/svg+xml" href="/glove.svg?v=car-1" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=car-1" />
+  </head>
+  <body>
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <div id="hud">
+      <header id="top">
+        <div class="side tank">
+          <span class="name" lang="zh-Hant-TW">博愛座阿姨</span>
+          <div class="bar" role="meter" aria-label="博愛座阿姨體力" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i><b></b></div>
+          <span class="wins" aria-label="博愛座阿姨勝場"></span>
+        </div>
+        <h1 class="vs"><span class="sr-only">博愛座大亂鬥，博愛座阿姨對決捷運乘客</span><span aria-hidden="true">對決</span></h1>
+        <div class="side noodle">
+          <span class="name" lang="zh-Hant-TW">捷運乘客</span>
+          <div class="bar" role="meter" aria-label="捷運乘客體力" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i><b></b></div>
+          <span class="wins" aria-label="捷運乘客勝場"></span>
+        </div>
+      </header>
+      <div id="subtitle" lang="zh-Hant-TW"></div>
+      <button id="sound" class="round" aria-label="音效" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="spk" d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" /><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.4a8 8 0 0 1 0 11.2" /><path class="off" d="M16 9.5l5 5M21 9.5l-5 5" /></svg>
+      </button>
+      <button id="music" class="round" aria-label="關閉配樂" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linejoin="round" d="M7 17V6l12-3v12M7 10l12-3"/>
+          <g fill="currentColor" stroke="none"><ellipse cx="4.8" cy="17.5" rx="3.8" ry="3.2"/><ellipse cx="16.6" cy="15" rx="3.8" ry="3.2"/></g>
+          <path class="off" d="M3 3l18 18"/>
+        </svg>
+      </button>
+      <button id="quit" class="round" aria-label="返回觀戰" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" /></svg>
+      </button>
+      <div id="replay" hidden><i></i>精彩重播</div>
+      <div id="call" aria-live="polite"></div>
+      <div id="loading" role="status"><span>博愛座大亂鬥<br>列車進站中⋯</span><button hidden id="retry">重新載入</button></div>
+      <div id="pick">
+        <button id="play-tank" class="pick tank"><small>扮演</small><span lang="zh-Hant-TW">博愛座阿姨</span></button>
+        <button id="play-noodle" class="pick noodle"><small>扮演</small><span lang="zh-Hant-TW">捷運乘客</span></button>
+        <button id="rematch" class="pick again" hidden>再打一場</button>
+      </div>
+      <a id="credits" href="/credits.html" target="_blank" rel="noopener">製作名單</a>
+      <button id="skip" hidden>跳過 <svg aria-hidden="true" viewBox="0 0 18 16"><path d="M1 1v14L12 8zM13 1h3v14h-3z"/></svg></button>
+      <div id="pad" hidden>
+        <div class="shopping">
+          <button id="bag" class="act" aria-label="甩袋">
+            <svg viewBox="0 0 52 40" aria-hidden="true">
+              <g transform="rotate(-19 28 21)">
+                <path fill="none" stroke-width="4" d="M20 17V9a8 8 0 0 1 16 0v8"/>
+                <path fill="#fef8e4" d="M11 14h34l-3 22H14z"/>
+                <path stroke="#0c9076" stroke-width="5" d="M13 19h30"/><path stroke="#ed4025" stroke-width="5" d="M14 25h28"/>
+                <path stroke="#1664a3" stroke-width="4" d="M15 31h26"/>
+              </g>
+              <path fill="none" d="M2 10l8 2M2 19l5-1"/>
+            </svg>
+            <span>甩袋</span>
+          </button>
+          <button id="pass" class="act" aria-label="交袋">
+            <svg viewBox="0 0 52 40" aria-hidden="true">
+              <path fill="none" d="M8 13V9a6 6 0 0 1 12 0v4"/>
+              <path d="M4 13h20l2 17H2z"/>
+              <path class="arrow" fill="none" stroke-width="4.5" d="M31 20h17m-8-8 8 8-8 8"/>
+            </svg>
+            <span>交袋</span>
+          </button>
+        </div>
+        <div id="stick" role="group" aria-label="左右移動">
+          <svg viewBox="0 0 100 56" aria-hidden="true"><path d="M6 28l12 8V20zM94 28L82 20v16z"/></svg>
+          <i></i>
+        </div>
+        <svg width="0" height="0" aria-hidden="true">
+          <defs>
+            <g id="glove">
+              <path d="M13 19C14 7 32 1 39 13c7 11-2 23-13 21l-6-2-6 5c-5 0-12-11-10-15l5-4z"/>
+              <path fill="none" d="M13 19q0 5 3 7M19 32q3-1 4-4"/>
+              <path class="rays" d="M44 9l4-3M46 17l5-1M46 25l4 2"/>
+            </g>
+          </defs>
+        </svg>
+        <div class="actions">
+          <button id="hop" class="act" aria-label="跳躍">
+            <svg viewBox="0 0 52 40" aria-hidden="true"><path d="M26 3 9 19h11v17h12V19h11z"/></svg>
+            <span>跳躍</span>
+          </button>
+          <button id="flop" class="act" aria-label="裝死">
+            <svg viewBox="0 0 52 40" aria-hidden="true">
+              <circle cx="12" cy="9" r="5"/>
+              <path fill="none" stroke-width="5.6" d="m3 19 9 2 7-4 10 10 10-5 9 3M18 17 28 8m1 19 8 2 6 7"/>
+              <path d="m19 13 13 13-5 4-13-10zM38 11l5-6m2 8 5-4"/>
+            </svg>
+            <span>裝死</span>
+          </button>
+          <button id="hay" class="act" aria-label="重拳" disabled>
+            <svg viewBox="0 0 52 40" aria-hidden="true"><path fill="none" stroke-width="3.4" d="m26 2 4 10L42 6l-5 11 12 3-12 4 5 11-12-6-5 9-4-10-11 7 4-11-12-4 13-3L10 6l12 6z"/></svg>
+            <span>重拳</span>
+          </button>
+          <button id="jab" class="act strike" aria-label="刺拳">
+            <svg viewBox="0 0 54 40" aria-hidden="true"><use href="#glove"/></svg>
+            <span>刺拳</span>
+          </button>
+          <button id="cross" class="act strike" aria-label="直拳">
+            <svg viewBox="0 0 54 40" aria-hidden="true"><use href="#glove" transform="translate(54 0) scale(-1 1)"/></svg>
+            <span>直拳</span>
+          </button>
+          <button id="kick" class="act strike" aria-label="飛踢">
+            <svg viewBox="0 0 54 40" aria-hidden="true">
+              <path d="M19 5h17l1 26-10 2-2-3c-5 5-15 7-21 5-2-1-2-6 2-9 4-3 12-2 14-7z"/>
+              <path class="rays" d="M43 12l6-4m-5 11h7m-8 6 6 4"/>
+            </svg>
+            <span>飛踢</span>
+          </button>
+        </div>
+      </div>
+      <p id="status" class="sr-only" aria-live="polite"></p>
+    </div>
+    <noscript>請開啟瀏覽器的指令碼功能，才能開始遊戲。</noscript>
+    <script>
+      // Keep recovery available if the bundle fails before the first frame.
+      const loader = document.getElementById('loading')
+      const retry = document.getElementById('retry')
+      retry.onclick = () => location.reload()
+      function offerReload(message) {
+        if (loader.hidden) return
+        loader.firstElementChild.textContent = message
+        retry.hidden = false
+      }
+      window.addEventListener('error', e => {
+        if (e.target instanceof HTMLScriptElement || e.error)
+          offerReload('遊戲無法啟動，請重新載入或換個瀏覽器。')
+      }, true)
+      window.addEventListener('unhandledrejection', () => offerReload('遊戲無法啟動，請重新載入。'))
+      setTimeout(() => offerReload('列車稍有延誤，請稍候或重新載入。'), 25000)
+    </script>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

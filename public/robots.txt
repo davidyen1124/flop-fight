@@ -1,0 +1,24 @@
+# Let messaging and social apps read the card, while keeping the game unlisted.
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: meta-externalfetcher
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Discordbot
+User-agent: Slackbot
+User-agent: Slackbot-LinkExpanding
+User-agent: TelegramBot
+User-agent: WhatsApp
+User-agent: Line
+User-agent: LineBot
+User-agent: Applebot
+User-agent: iMessageBot
+User-agent: SkypeUriPreview
+User-agent: Pinterestbot
+User-agent: redditbot
+User-agent: Bluesky
+User-agent: Iframely
+Allow: /
+
+User-agent: *
+Disallow: /
